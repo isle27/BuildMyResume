@@ -1,0 +1,40 @@
+.previewCard {
+  padding: 30px;
+  min-height: 80vh;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.previewCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1a202c;
+}
+
+.sectionText {
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.skillsStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  background-color: #3182ce;
+  color: #ffffff;
+  font-weight: 500;
+}
